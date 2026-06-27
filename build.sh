@@ -1,0 +1,1 @@
+x86_64-linux-gnu-gcc -o Arca arca.c sqlite3.c -lpthread

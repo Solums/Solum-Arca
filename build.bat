@@ -1,0 +1,1 @@
+gcc -D_WIN32_WINNT=0x0601 -mwindows -o Arca.exe arca.c sqlite3.c resource.o -lshlwapi -static
